@@ -1,0 +1,19 @@
+icecream<-data.frame(day=1:10,
+                     temperature=c(28,29,30,31,32,33,34,35,36,37),
+                     sales=c(120,135,150,165,180,205,230,260,290,320)
+                     )
+plot(icecream$temperature,icecream$sales,
+     lwd=2,
+     type="b",
+     col="red",
+     xlab="temperature",
+     ylab = "sales",main="sales prediction",pch=2)
+.................................................................
+ads<-c(10,20,30,40,50)
+discount<-c(2,4,6,8,10)
+visits<-c(100,150,200,260,300)
+sales<-c(200,350,500,20,700)
+data<-data.frame(ads,sales,discount,visits)
+data
+m_model<-lm(sales~ads+discount+visits,data=data)
+summary(m_model)
